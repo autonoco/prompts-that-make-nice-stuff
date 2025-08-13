@@ -1,0 +1,117 @@
+# Metadata Template for Prompt Submissions
+# This file provides the structure for prompt metadata
+# Copy this format to the top of your prompt markdown files
+
+---
+# Basic Information
+title: "Your Component/Feature Name"
+description: "Brief one-line description of what this creates"
+
+# Categorization
+category: "ui-components"  # Options: ui-components, backend, full-stack, devops, algorithms
+subcategory: "navigation"   # Examples: navigation, forms, modals, apis, databases, authentication
+
+# Technical Details
+frameworks:
+  - "React"
+  - "Next.js"
+  - "Tailwind CSS"
+  - "shadcn/ui"
+
+languages:
+  - "TypeScript"
+  - "JavaScript"
+  - "CSS"
+
+dependencies:
+  - name: "framer-motion"
+    version: "^10.0.0"
+    required: true
+  - name: "lucide-react"
+    version: "latest"
+    required: true
+
+# Complexity & Time
+difficulty: "intermediate"  # Options: beginner, intermediate, advanced
+timeEstimate: "30 minutes"  # Examples: 15 minutes, 1 hour, 2-3 hours
+linesOfCode: 250           # Approximate lines of code generated
+
+# Testing & Compatibility
+testedWith:
+  - name: "Claude 3.5"
+    version: "Sonnet"
+    date: "2024-01-15"
+    success: true
+  - name: "GPT-4"
+    version: "Turbo"
+    date: "2024-01-14"
+    success: true
+  - name: "Cursor"
+    version: "0.24.0"
+    date: "2024-01-13"
+    success: true
+
+browserCompatibility:
+  - "Chrome 120+"
+  - "Firefox 120+"
+  - "Safari 17+"
+  - "Edge 120+"
+
+# Features & Capabilities
+features:
+  - "Responsive design"
+  - "Smooth animations"
+  - "Accessibility compliant (WCAG 2.1 AA)"
+  - "Dark mode support"
+  - "TypeScript support"
+  - "SEO optimized"
+
+performance:
+  bundleSize: "12KB"        # Approximate size added to bundle
+  loadTime: "<100ms"        # Expected load time
+  lighthouse: 95            # Lighthouse score if applicable
+
+# Authorship & Versioning
+author: 
+  github: "YourGitHubUsername"
+  name: "Your Name (optional)"
+  
+dateCreated: "2024-01-15"
+lastUpdated: "2024-01-15"
+version: "1.0.0"
+
+# Tags for Search & Discovery
+tags:
+  - "mobile"
+  - "responsive"
+  - "navigation"
+  - "hamburger-menu"
+  - "animation"
+  - "modern"
+  - "accessible"
+
+# Links & Resources
+resources:
+  demo: "https://your-demo-link.com"
+  sandbox: "https://codesandbox.io/..."
+  video: "https://youtube.com/..."
+  documentation: "https://docs-link.com"
+
+# Quality Metrics
+quality:
+  codeQuality: "A"          # A, B, C rating
+  documentation: "Complete"  # Complete, Partial, Minimal
+  testCoverage: "High"      # High, Medium, Low, None
+  
+# License
+license: "MIT"
+
+# Additional Notes
+notes: |
+  This prompt has been extensively tested and produces production-ready code.
+  Special attention has been paid to accessibility and performance.
+  Includes comprehensive error handling and edge case management.
+
+# Schema Version (for future compatibility)
+schemaVersion: "1.0.0"
+---
